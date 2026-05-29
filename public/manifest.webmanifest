@@ -1,0 +1,17 @@
+{
+  "name": "Gouthu Sireesha Official",
+  "short_name": "Sireesha MLA",
+  "description": "Citizen-first digital platform for Palasa Constituency.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFF00",
+  "theme_color": "#2F5C2F",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
